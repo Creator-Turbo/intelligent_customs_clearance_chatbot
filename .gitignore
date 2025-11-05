@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.local
+.env.*
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# data 
+data1/
